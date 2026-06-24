@@ -1,7 +1,7 @@
 const services = [
   "discord",
   "vercel",
-  "docker",
+  "openai",
   "netflix",
   "cloudflare",
   "github",
@@ -12,8 +12,8 @@ const services = [
   "amazon",
   "spotify",
   "reddit",
-  "openai",
   "facebook",
+  "firebase",
 ];
 
 const requests = services.map(
@@ -35,6 +35,7 @@ Promise.all(requests).then((results) => {
 
     <!-- Top row -->
     <div class="flex justify-between items-center">
+     <img src="${r.data.logo_url}" alt="icon" class="rounded-4xl w-10" />
       <p class="font-semibold text-gray-800">
         ${r.data.name}
       </p>
@@ -61,3 +62,7 @@ Promise.all(requests).then((results) => {
 `;
   });
 });
+
+fetch("https://isitdownstatus.com/api/v1/status/cloudflare")
+  .then((request) => request.json())
+  .then((request) => console.log(request));
