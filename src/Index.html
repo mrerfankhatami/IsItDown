@@ -5,9 +5,31 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Is It Down?</title>
     <link rel="stylesheet" href="./output.css" />
+    <link rel="stylesheet" href="./main.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald&family=Overpass:ital,wght@0,100..900;1,100..900&family=Pliant:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Stack+Sans+Headline:wght@700&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body>
-    <h1 class="bg-amber-500 text-cyan-800">Hello</h1>
+  <body class="bg-[#293681] p-10 h-full">
+    <!-- #00C68D -->
+    <h1 class="text-center text-[#95CCDD] text-7xl">
+      Hello and Welcome to my IsItDown App.
+    </h1>
+
+    <div
+      class="w-[70%] h-2/4 mx-auto my-10 pt-5 border border-[#D0E7E6] rounded-4xl flex flex-col justify-start items-center"
+    >
+      <p class="text-center text-[#FFD400] text-2xl">Is It Down?</p>
+      <div
+        class="grid w-full h-full grid-cols-3 grid-rows-5 p-10"
+        id="container"
+      >
+        <!-- loaded from the js -->
+      </div>
+    </div>
     <script src="./main.js"></script>
   </body>
 </html>
